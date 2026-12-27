@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bánh Mì Toàn Trang — Lò Bánh Mì Truyền Thống</title>
+  <meta
+    name="description"
+    content="Bánh Mì Toàn Trang — Lò bánh mì truyền thống tại 29/15 Lạc Long Quân, xã Đơn Dương, Lâm Đồng. Mở cửa 24/24, 9 dòng bánh nướng nóng từ 2.000 VND."
+  />
+  <meta name="theme-color" content="#a93226" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+  <!-- Open Graph / Zalo & Facebook Share Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="vi_VN" />
+  <meta property="og:site_name" content="Bánh Mì Toàn Trang" />
+  <meta property="og:url" content="https://khoaken.github.io/BanhMiToanTrang/" />
+  <meta property="og:title" content="Bánh Mì Toàn Trang — Lò Bánh Mì Truyền Thống (Mở Cửa 24/24)" />
+  <meta
+    property="og:description"
+    content="Lò bánh mì truyền thống tại 29/15 Lạc Long Quân, Đơn Dương, Lâm Đồng. Đa dạng 9 dòng bánh nướng nóng mỗi ngày, giá bình dân từ 2.000 – 10.000 VND."
+  />
+  <meta property="og:image" content="https://khoaken.github.io/BanhMiToanTrang/Menu/MenuTong.jpg" />
+  <meta property="og:image:width" content="864" />
+  <meta property="og:image:height" content="1184" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Bánh Mì Toàn Trang — Lò Bánh Mì Truyền Thống" />
+  <meta
+    name="twitter:description"
+    content="Mở cửa 24/24 tại 29/15 Lạc Long Quân, xã Đơn Dương, Lâm Đồng. 9 dòng bánh nướng nóng từ 2.000 VND."
+  />
+  <meta name="twitter:image" content="https://khoaken.github.io/BanhMiToanTrang/Menu/MenuTong.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;0,900;1,600;1,700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./styles/tokens.css" />
+  <link rel="stylesheet" href="./styles/main.css" />
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Header & Sticky Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup" aria-label="Bánh Mì Toàn Trang — Trang chủ">
+        <svg class="brand-icon" viewBox="0 0 44 44" width="40" height="40" aria-hidden="true">
+          <circle cx="22" cy="22" r="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2" />
+          <g transform="rotate(-32 22 22)">
+            <rect x="8" y="15.5" width="28" height="13" rx="6.5" fill="var(--crust-gold)" stroke="var(--ink-primary)" stroke-width="1.5" />
+            <path d="M15 16.5 L18 22 M21.5 16.5 L24.5 22 M28 16.5 L30.5 21.5" stroke="var(--ink-primary)" stroke-width="1.5" stroke-linecap="round" />
+          </g>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-sub">BÁNH MÌ</span>
+          <span class="brand-main">TOÀN TRANG</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a href="#gioi-thieu" class="nav-link">Giới thiệu</a>
+        <a href="#thuc-don" class="nav-link">Thực đơn</a>
+        <a href="#diem-noi-bat" class="nav-link">Điểm nổi bật</a>
+        <a href="#thu-vien" class="nav-link">Thư viện</a>
+        <a href="#lien-he" class="nav-link nav-cta">
+          Đặt bánh
+          <span class="order-badge" id="nav-order-count" hidden>0</span>
+        </a>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="mobile-menu-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+        aria-label="Mở menu điều hướng"
+      >
+        <span class="menu-toggle-bar"></span>
+        <span class="menu-toggle-bar"></span>
+        <span class="menu-toggle-bar"></span>
+      </button>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Điều hướng di động" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#gioi-thieu" class="mobile-nav-link">Giới thiệu</a>
+        <a href="#thuc-don" class="mobile-nav-link">Thực đơn</a>
+        <a href="#diem-noi-bat" class="mobile-nav-link">Điểm nổi bật</a>
+        <a href="#thu-vien" class="mobile-nav-link">Thư viện ảnh</a>
+        <a href="#lien-he" class="mobile-nav-link mobile-nav-cta">Liên hệ &amp; Đặt bánh</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Lò Bánh Mì Truyền Thống &bull; Hương Vị Sài Gòn Xưa
+          </p>
+
+          <h1 id="hero-title" class="hero-title">
+            Ổ bánh mì <em>giòn rụm</em>,<br />
+            thơm ấm mùi lò mỗi sáng
+          </h1>
+
+          <p class="hero-lead">
+            <strong>Bánh Mì Toàn Trang</strong> gìn giữ nét mộc mạc của tiệm bánh mì Việt Nam xưa:
+            vỏ vàng mỏng giòn, ruột mềm xốp tự nhiên, đa dạng 9 dòng bánh nướng mới với mức giá bình dân từ 2.000 VND.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#thuc-don" class="btn btn-primary">Xem thực đơn</a>
+            <a href="#lien-he" class="btn btn-secondary">Liên hệ đặt hàng</a>
+          </div>
+
+          <dl class="hero-facts">
+            <div class="hero-fact">
+              <dt>Dòng bánh</dt>
+              <dd>9 loại truyền thống</dd>
+            </div>
+            <div class="hero-fact">
+              <dt>Mức giá</dt>
+              <dd>2.000 – 10.000 VND</dd>
+            </div>
+            <div class="hero-fact">
+              <dt>Phục vụ</dt>
+              <dd>Mở cửa 24/24</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="hero-frame-primary">
+            <img
+              src="./Menu/BanhMiThuong.jpg"
+              alt="Bánh Mì Thường vàng giòn tại Bánh Mì Toàn Trang"
+              width="864"
+              height="1184"
+              fetchpriority="high"
+            />
+            <figcaption class="hero-caption">
+              <span>Bánh Mì Thường</span>
+              <strong>2.500 VND</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="hero-frame-secondary">
+            <img
+              src="./Menu/BanhMiKhay.jpg"
+              alt="Bánh Mì Khay nướng nguyên mẻ tại Bánh Mì Toàn Trang"
+              width="864"
+              height="1184"
+            />
+            <figcaption class="hero-caption-mini">Bánh Mì Khay &bull; 10.000 VND</figcaption>
+          </figure>
+
+          <div class="vintage-stamp" aria-hidden="true">
+            <svg viewBox="0 0 120 120" width="112" height="112">
+              <defs>
+                <path id="stamp-circle" d="M 60, 60 m -42, 0 a 42,42 0 1,1 84,0 a 42,42 0 1,1 -84,0" />
+              </defs>
+              <circle cx="60" cy="60" r="55" fill="var(--bg-card)" stroke="var(--brick-red)" stroke-width="2" />
+              <circle cx="60" cy="60" r="50" fill="none" stroke="var(--brick-red)" stroke-width="1" stroke-dasharray="3 2" />
+              <text fill="var(--brick-red)" font-size="8.6" font-weight="700" letter-spacing="1.6">
+                <textPath href="#stamp-circle" startOffset="2%">BÁNH MÌ TOÀN TRANG &bull; NƯỚNG NÓNG MỖI NGÀY &bull;</textPath>
+              </text>
+              <text x="60" y="56" text-anchor="middle" fill="var(--ink-primary)" font-family="Playfair Display, serif" font-size="14" font-weight="800">CHUẨN VỊ</text>
+              <text x="60" y="72" text-anchor="middle" fill="var(--brick-red)" font-size="9" font-weight="700" letter-spacing="1">LÒ XƯA</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Giới Thiệu -->
+    <section class="section section-paper" id="gioi-thieu" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <div class="about-photo-main">
+            <img
+              src="./Menu/BanhMiDacRuot.jpg"
+              alt="Bánh Mì Đặc Ruột vỏ giòn, ruột mềm chắc"
+              loading="lazy"
+              width="864"
+              height="1184"
+            />
+            <span class="photo-plate">Ổ Đặc Ruột &mdash; 3.000 VND</span>
+          </div>
+          <div class="about-photo-inset">
+            <img
+              src="./Menu/BanhMiHoaHong.jpg"
+              alt="Mẻ Bánh Mì Hoa Hồng vừa ra lò"
+              loading="lazy"
+              width="864"
+              height="1184"
+            />
+          </div>
+        </div>
+
+        <div class="about-copy reveal">
+          <p class="section-kicker">Câu chuyện lò bánh</p>
+          <h2 id="about-title" class="section-title">
+            Gần gũi như tiệm bánh mì góc phố ngày cũ
+          </h2>
+          <div class="ornament-rule" aria-hidden="true">
+            <span></span><i>&#9670;</i><span></span>
+          </div>
+          <p>
+            Ở <strong>Bánh Mì Toàn Trang</strong>, mỗi ổ bánh bắt đầu từ sự chỉn chu trong từng mẻ bột và nhiệt lò.
+            Chúng tôi không chạy theo cầu kỳ phô trương mà tập trung vào điều làm nên linh hồn của bánh mì Việt:
+            lớp vỏ vàng ươm giòn tan khi vừa bẻ, bên trong ruột mềm tơi và thoảng mùi lúa mì ấm áp.
+          </p>
+          <p>
+            Từ ổ bánh mì thường cho bữa sáng vội, ổ bánh mì đặc ruột chắc tay, ổ bánh mì đại cho cả nhà,
+            đến những mẻ bánh mì cua, bánh mì hoa hồng hay bánh mì sấy bơ đường thơm béo — tất cả đều giữ mức giá
+            dễ chịu để ai cũng có thể ghé mua mỗi ngày.
+          </p>
+
+          <blockquote class="vintage-quote">
+            “Ngon ở độ giòn vừa tới, ấm ở sự mộc mạc quen thuộc của từng ổ bánh mới ra lò.”
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Thực Đơn -->
+    <section class="section" id="thuc-don" aria-labelledby="menu-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <div>
+            <p class="section-kicker">Thực đơn chính thức</p>
+            <h2 id="menu-title" class="section-title">Bảng giá &amp; Các dòng bánh tại lò</h2>
+          </div>
+          <button type="button" class="btn btn-outline-sm" id="open-menu-poster">
+            Xem ảnh thực đơn gốc
+          </button>
+        </header>
+
+        <!-- Vintage Menu Board -->
+        <div class="menu-board reveal" aria-label="Bảng niêm yết giá thực đơn">
+          <div class="menu-board-header">
+            <span class="board-subtitle">NIÊM YẾT GIÁ TẠI TIỆM</span>
+            <h3 class="board-title">THỰC ĐƠN BÁNH MÌ TOÀN TRANG</h3>
+            <span class="board-meta">Đơn vị tính: VND</span>
+          </div>
+          <div class="menu-board-body" id="menu-board-list">
+            <!-- Rendered from data/menu.js -->
+          </div>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="menu-controls reveal">
+          <div class="filter-bar" role="tablist" aria-label="Lọc thực đơn theo nhóm" id="menu-filters">
+            <!-- Rendered from data/menu.js -->
+          </div>
+          <p class="menu-hint">Nhấn vào hình để xem ảnh lớn, hoặc chọn <strong>+ Thêm vào phiếu</strong> để lập đơn đặt bánh.</p>
+        </div>
+
+        <!-- Product Cards Grid -->
+        <div class="menu-grid" id="menu-cards-grid">
+          <!-- Rendered from data/menu.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Điểm Nổi Bật -->
+    <section class="section section-paper" id="diem-noi-bat" aria-labelledby="highlights-title">
+      <div class="container">
+        <header class="section-header section-header-centered reveal">
+          <p class="section-kicker">Nét riêng của Toàn Trang</p>
+          <h2 id="highlights-title" class="section-title">Vì sao thực khách quen ghé mỗi ngày</h2>
+        </header>
+
+        <ol class="highlights-grid">
+          <li class="highlight-item reveal">
+            <div class="highlight-top">
+              <span class="highlight-num">01</span>
+              <svg class="highlight-icon" viewBox="0 0 36 36" width="32" height="32" aria-hidden="true">
+                <path d="M6 25 C6 15 11 10 18 10 C25 10 30 15 30 25 Z" fill="none" stroke="currentColor" stroke-width="1.8" />
+                <path d="M4 25 H32 M13 18 C13 14 15.5 13 18 13 C20.5 13 23 14 23 18" fill="none" stroke="currentColor" stroke-width="1.6" />
+                <path d="M18 6 V8 M11 7 L12.5 9 M25 7 L23.5 9" stroke="var(--brick-red)" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Nướng nóng theo mẻ</h3>
+            <p>Bánh ra lò đều đặn để giữ trọn lớp vỏ giòn rụm và hương bột nướng thơm nhẹ đặc trưng.</p>
+          </li>
+
+          <li class="highlight-item reveal">
+            <div class="highlight-top">
+              <span class="highlight-num">02</span>
+              <svg class="highlight-icon" viewBox="0 0 36 36" width="32" height="32" aria-hidden="true">
+                <rect x="6" y="13" width="24" height="11" rx="5.5" fill="none" stroke="currentColor" stroke-width="1.8" />
+                <path d="M13 14 L15.5 19 M18 14 L20.5 19 M23 14 L25 18.5" stroke="var(--brick-red)" stroke-width="1.6" stroke-linecap="round" />
+                <path d="M10 28 H26" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2 2" />
+              </svg>
+            </div>
+            <h3>Đa dạng 9 dòng bánh</h3>
+            <p>Từ bánh mì thường, đặc ruột, bánh mì que đến bánh mì cua, hoa hồng, bánh mì khay và sấy bơ đường.</p>
+          </li>
+
+          <li class="highlight-item reveal">
+            <div class="highlight-top">
+              <span class="highlight-num">03</span>
+              <svg class="highlight-icon" viewBox="0 0 36 36" width="32" height="32" aria-hidden="true">
+                <circle cx="18" cy="18" r="12" fill="none" stroke="currentColor" stroke-width="1.8" />
+                <circle cx="18" cy="18" r="8.5" fill="none" stroke="var(--brick-red)" stroke-width="1.2" stroke-dasharray="2 2" />
+                <path d="M15 14 H21 M15 18 H20 M16 14 V23" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Giá bình dân, minh bạch</h3>
+            <p>Niêm yết rõ ràng từ 2.000 đến 10.000 VND — giữ trọn sự thân thiện của tiệm bánh mì khu phố.</p>
+          </li>
+
+          <li class="highlight-item reveal">
+            <div class="highlight-top">
+              <span class="highlight-num">04</span>
+              <svg class="highlight-icon" viewBox="0 0 36 36" width="32" height="32" aria-hidden="true">
+                <path d="M8 14 H28 L26 28 H10 Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                <path d="M13 14 V11 C13 8.5 15 7 18 7 C21 7 23 8.5 23 11 V14" fill="none" stroke="var(--brick-red)" stroke-width="1.8" />
+                <path d="M14 20 H22" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Tiện lợi cho mọi nhu cầu</h3>
+            <p>Phù hợp mua lẻ ăn sáng, chia sẻ gia đình hoặc đặt số lượng cho quán ăn và sự kiện.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Thư Viện Hình Ảnh -->
+    <section class="section" id="thu-vien" aria-labelledby="gallery-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <div>
+            <p class="section-kicker">Góc ảnh sản phẩm</p>
+            <h2 id="gallery-title" class="section-title">Tạp chí nhỏ từ lò Bánh Mì Toàn Trang</h2>
+          </div>
+          <p class="section-note">Hình ảnh thực tế các dòng bánh hiện có trong thực đơn.</p>
+        </header>
+
+        <div class="editorial-gallery" id="gallery-grid">
+          <!-- Rendered from data/menu.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Liên Hệ & Đặt Hàng -->
+    <section class="section section-paper" id="lien-he" aria-labelledby="contact-title">
+      <div class="container contact-layout">
+        <!-- Contact Info & Map -->
+        <div class="contact-info reveal">
+          <p class="section-kicker">Liên hệ &amp; Đặt hàng</p>
+          <h2 id="contact-title" class="section-title">Ghé tiệm hoặc lập phiếu đặt bánh</h2>
+          <p class="contact-intro">
+            Chọn sẵn số lượng các loại bánh bạn cần ở phiếu bên cạnh để tính nhanh tổng tiền và sao chép đơn gửi cho tiệm.
+          </p>
+
+          <div id="contact-details-container" class="contact-card">
+            <!-- Rendered dynamically from data/siteConfig.js -->
+          </div>
+
+          <div id="contact-map-container" class="map-frame" hidden>
+            <!-- Rendered when googleMapsEmbedUrl is provided in data/siteConfig.js -->
+          </div>
+        </div>
+
+        <!-- Interactive Retro Order Slip -->
+        <aside class="order-slip reveal" aria-labelledby="order-slip-title">
+          <div class="slip-header">
+            <span class="slip-kicker">PHIẾU ĐẶT BÁNH NHANH</span>
+            <h3 id="order-slip-title" class="slip-title">Bánh Mì Toàn Trang</h3>
+          </div>
+
+          <div class="slip-quick-add">
+            <label for="quick-add-select" class="sr-only">Chọn nhanh món bánh</label>
+            <select id="quick-add-select" class="slip-select">
+              <!-- Options populated from data/menu.js -->
+            </select>
+            <button type="button" class="btn btn-sage-sm" id="quick-add-btn">+ Thêm</button>
+          </div>
+
+          <div class="slip-items" id="order-slip-items" aria-live="polite">
+            <!-- Rendered dynamically -->
+          </div>
+
+          <div class="slip-summary">
+            <div class="slip-total-row">
+              <span>Tổng cộng (<span id="order-total-qty">0</span> món)</span>
+              <strong id="order-total-price">0 VND</strong>
+            </div>
+          </div>
+
+          <div class="slip-fields">
+            <div class="field-group">
+              <label for="order-customer">Tên người đặt (tùy chọn)</label>
+              <input id="order-customer" type="text" placeholder="Ví dụ: Anh Minh / Chị Lan" />
+            </div>
+            <div class="field-group">
+              <label for="order-note">Ghi chú (tùy chọn)</label>
+              <input id="order-note" type="text" placeholder="Ví dụ: Lấy lúc 7h sáng, bánh mì que Big Size" />
+            </div>
+          </div>
+
+          <div class="slip-actions">
+            <button type="button" class="btn btn-primary btn-full" id="copy-order-btn" disabled>
+              Sao chép phiếu đặt bánh
+            </button>
+            <button type="button" class="btn btn-ghost-sm" id="clear-order-btn" disabled>
+              Xóa phiếu
+            </button>
+          </div>
+
+          <div class="slip-direct-channels" id="slip-direct-channels" hidden>
+            <!-- Automatically populated when phone/zalo is set in data/siteConfig.js -->
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand-lockup brand-lockup-light">
+          <svg class="brand-icon" viewBox="0 0 44 44" width="38" height="38" aria-hidden="true">
+            <circle cx="22" cy="22" r="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2" />
+            <g transform="rotate(-32 22 22)">
+              <rect x="8" y="15.5" width="28" height="13" rx="6.5" fill="var(--crust-gold)" stroke="var(--bg-dark)" stroke-width="1.5" />
+              <path d="M15 16.5 L18 22 M21.5 16.5 L24.5 22 M28 16.5 L30.5 21.5" stroke="var(--bg-dark)" stroke-width="1.5" stroke-linecap="round" />
+            </g>
+          </svg>
+          <span class="brand-text">
+            <span class="brand-sub">BÁNH MÌ</span>
+            <span class="brand-main">TOÀN TRANG</span>
+          </span>
+        </a>
+        <p class="footer-desc">
+          Lò bánh mì truyền thống — gìn giữ hương vị giòn thơm mộc mạc của tiệm bánh mì Việt Nam xưa.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Điều hướng</h3>
+        <ul class="footer-links">
+          <li><a href="#gioi-thieu">Giới thiệu</a></li>
+          <li><a href="#thuc-don">Thực đơn &amp; Bảng giá</a></li>
+          <li><a href="#diem-noi-bat">Điểm nổi bật</a></li>
+          <li><a href="#thu-vien">Thư viện hình ảnh</a></li>
+          <li><a href="#lien-he">Liên hệ &amp; Đặt bánh</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Liên hệ</h3>
+        <div id="footer-contact-info" class="footer-contact">
+          <!-- Populated from data/siteConfig.js -->
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; <span id="current-year"></span> Bánh Mì Toàn Trang. Giữ trọn hương vị truyền thống.</p>
+        <a href="#top" class="back-to-top">Lên đầu trang &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-panel">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Đóng ảnh">&times;</button>
+      <img id="lightbox-img" src="" alt="" />
+      <div class="lightbox-footer">
+        <p id="lightbox-caption" class="lightbox-caption"></p>
+        <span id="lightbox-price" class="lightbox-price"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Quick Contact Bar -->
+  <div class="mobile-quick-bar" id="mobile-quick-bar" role="region" aria-label="Liên hệ nhanh" hidden>
+    <!-- Populated from data/siteConfig.js -->
+  </div>
+
+  <!-- Toast Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

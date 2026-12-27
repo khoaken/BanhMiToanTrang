@@ -1,0 +1,60 @@
+/* ==========================================================================
+   Design Tokens — Bánh Mì Toàn Trang (Retro / Vintage Sài Gòn)
+   ========================================================================== */
+
+:root {
+  /* Surface palette — Vàng kem giấy cũ */
+  --bg-cream: #f5eedc;
+  --bg-paper: #ebe0c6;
+  --bg-card: #faf5e8;
+  --bg-dark: #251710;
+  --bg-dark-elevated: #322017;
+
+  /* Brand & Accent — Đỏ gạch & Xanh lá trầm */
+  --brick-red: #a93226;
+  --brick-red-hover: #8a261c;
+  --brick-red-tint: rgba(169, 50, 38, 0.08);
+  --sage-green: #385842;
+  --sage-green-hover: #2b4533;
+  --sage-green-tint: rgba(56, 88, 66, 0.1);
+  --crust-gold: #c48426;
+
+  /* Ink & Borders — Nâu đậm */
+  --ink-primary: #2c1b12;
+  --ink-secondary: #5c4436;
+  --ink-muted: #786050;
+  --ink-on-dark: #f5eedc;
+  --ink-on-dark-muted: #d1c2a7;
+
+  --border-subtle: rgba(44, 27, 18, 0.16);
+  --border-medium: rgba(44, 27, 18, 0.32);
+  --border-strong: rgba(44, 27, 18, 0.65);
+
+  /* Typography */
+  --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Layout & Spacing */
+  --container-max: 1180px;
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+  --space-2xl: 5.5rem;
+
+  /* Radii — Subtle vintage print corners */
+  --radius-xs: 3px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+
+  /* Shadows — Flat retro offset & subtle paper depth */
+  --shadow-paper: 0 2px 10px rgba(44, 27, 18, 0.07);
+  --shadow-offset: 4px 4px 0 rgba(44, 27, 18, 0.14);
+  --shadow-offset-red: 4px 4px 0 var(--brick-red);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-base: 280ms;
+}
